@@ -12,7 +12,8 @@ on:
 
 jobs:
   build-deploy:
-    runs-on: ubuntu-latest
+    # Pinned: the prebuilt R packages below are for this release (noble)
+    runs-on: ubuntu-24.04
     permissions:
       contents: write
 
@@ -39,15 +40,26 @@ jobs:
     - name: Install system dependencies
       run: |
         sudo apt-get update
-        sudo apt-get install -y libcurl4-openssl-dev libfontconfig1-dev libfreetype6-dev libharfbuzz-dev libfribidi-dev libpng-dev libtiff5-dev libjpeg-dev
+        sudo apt-get install -y libcurl4-openssl-dev libfontconfig1-dev libfreetype6-dev libharfbuzz-dev libfribidi-dev libpng-dev libtiff5-dev libjpeg-dev libuv1-dev
 
     - name: Install R dependencies
       run: |
         # Remove .Rprofile to prevent renv from activating
         rm -f .Rprofile
 
-        # Install R packages
-        R --vanilla -e "install.packages(c('knitr', 'rmarkdown', 'conflicted', 'dplyr', 'fontawesome', 'fs', 'glue', 'gt', 'gtExtras', 'here', 'lubridate', 'readr', 'stringr', 'tidyr'), repos = 'https://cloud.r-project.org')"
+        # Install prebuilt binaries, and fail here if any package is missing
+        mkdir -p "$R_LIBS_USER"
+        cat > "$RUNNER_TEMP/install.R" <<'EOF'
+        options(
+          repos = c(CRAN = "https://packagemanager.posit.co/cran/__linux__/noble/latest"),
+          HTTPUserAgent = sprintf("R/%s R (%s)", getRversion(), paste(getRversion(), R.version$platform, R.version$arch, R.version$os))
+        )
+        pkgs <- c("knitr", "rmarkdown", "conflicted", "dplyr", "fontawesome", "fs", "glue", "gt", "gtExtras", "here", "lubridate", "readr", "stringr", "tidyr")
+        install.packages(pkgs)
+        ok <- vapply(pkgs, requireNamespace, logical(1), quietly = TRUE)
+        if (!all(ok)) stop("Failed to install: ", paste(pkgs[!ok], collapse = ", "))
+        EOF
+        Rscript --vanilla "$RUNNER_TEMP/install.R"
       env:
         R_LIBS_USER: ${{ runner.temp }}/Library
 

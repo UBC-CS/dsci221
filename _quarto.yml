@@ -3,9 +3,18 @@ project:
     port: 4200
   type: website
   output-dir: _site
+  render:
+    - "**/*.qmd"
+    - "**/*.md"
+    # Internal notes: never publish
+    - "!TODO.md"
+    - "!hw3notes.md"
+    - "!memorymar18.md"
   resources:
     - "slides/viz/*.html"
     - "slides/viz/*.svg"
+    # Archived past offerings (pre-rendered; copied as-is)
+    - "2025W2/**"
 
   # post-render:
   #   - R/combine-pdfs.R
@@ -54,11 +63,11 @@ website:
         contents:
           - href: setup.qmd
             text: "Setup"
-          - href: "https://canvas.ubc.ca/courses/182082"
+          - href: "https://canvas.ubc.ca/courses/197100"
             text: "Canvas"
           - href: "https://piazza.com/ubc.ca/winterterm22025/dsci221"
             text: "Piazza"
-          - href: "https://us.prairielearn.com/pl/course_instance/TBD"
+          - href: "https://us.prairielearn.com/pl/course_instance/243927"
             text: "PrairieLearn"
           - href: "https://us.prairietest.com"
             text: "PrairieTest"

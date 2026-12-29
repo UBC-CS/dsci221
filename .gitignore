@@ -146,3 +146,6 @@ dmypy.json
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+# Archived sites need their pre-built libraries (overrides dist/ above)
+!/2025W2/**/dist/
