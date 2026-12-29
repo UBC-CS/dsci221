@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>memorymar18 – DSCI 221: Data Structures and Algorithms for Data Science</title>
+<title>pa1_concept – DSCI 221: Data Structures and Algorithms for Data Science</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -23,31 +23,66 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
-<script src="site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="site_libs/quarto-nav/headroom.min.js"></script>
-<script src="site_libs/clipboard/clipboard.min.js"></script>
-<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="site_libs/quarto-search/fuse.min.js"></script>
-<script src="site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="./">
-<script src="site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/popper.min.js"></script>
-<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
-<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-2b91fda96fc4217d309e4768f8eb8023.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b00097fbe245c0658e8e1284714b1aa3.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-2b91fda96fc4217d309e4768f8eb8023.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
-<script src="site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-5ff2ea560eabcaebdaa22fb45eeecc82.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-9f8425f6da19d912e0b9c642b4a1a086.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-5ff2ea560eabcaebdaa22fb45eeecc82.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
-<script src="site_libs/quarto-contrib/iconify-3.0.0/iconify-icon.min.js"></script>
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-2b91fda96fc4217d309e4768f8eb8023.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-b00097fbe245c0658e8e1284714b1aa3.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-2b91fda96fc4217d309e4768f8eb8023.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-5ff2ea560eabcaebdaa22fb45eeecc82.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-9f8425f6da19d912e0b9c642b4a1a086.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-5ff2ea560eabcaebdaa22fb45eeecc82.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script src="../../site_libs/quarto-contrib/iconify-3.0.0/iconify-icon.min.js"></script>
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -76,12 +111,10 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 
 
-<link rel="stylesheet" href="styles/styles.css">
+<link rel="stylesheet" href="../../styles/styles.css">
 <meta property="og:title" content="DSCI 221: Data Structures and Algorithms for Data Science">
-<meta property="og:description" content="Course website for DSCI 221 of the Department of Computer Science at the University of British Columbia">
 <meta property="og:site_name" content="DSCI 221: Data Structures and Algorithms for Data Science">
 <meta name="twitter:title" content="DSCI 221: Data Structures and Algorithms for Data Science">
-<meta name="twitter:description" content="Course website for DSCI 221 of the Department of Computer Science at the University of British Columbia">
 <meta name="twitter:card" content="summary">
 </head>
 
@@ -280,7 +313,7 @@ ul.task-list li input[type="checkbox"] {
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
-      <a href="./">DSCI 221: Data Structures and Algorithms for Data Science</a> 
+      <a href="../../">DSCI 221: Data Structures and Algorithms for Data Science</a> 
         <div class="sidebar-tools-main">
   <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
 </div>
@@ -304,19 +337,19 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./announcements.html" class="sidebar-item-text sidebar-link">
+  <a href="../../announcements.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Announcements</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./syllabus.html" class="sidebar-item-text sidebar-link">
+  <a href="../../syllabus.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Syllabus</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./index.html" class="sidebar-item-text sidebar-link">
+  <a href="../../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Schedule</span></a>
   </div>
 </li>
@@ -333,7 +366,7 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./setup.html" class="sidebar-item-text sidebar-link">
+  <a href="../../setup.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Setup</span></a>
   </div>
 </li>
@@ -371,7 +404,7 @@ ul.task-list li input[type="checkbox"] {
   </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./about.html" class="sidebar-item-text sidebar-link">
+  <a href="../../about.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">About</span></a>
   </div>
 </li>
@@ -385,9 +418,26 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#shape-angles-groups-notes" id="toc-shape-angles-groups-notes" class="nav-link active" data-scroll-target="#shape-angles-groups-notes">Shape Angles Groups Notes</a></li>
+  <li><a href="#pa1-wildlife-encounters" id="toc-pa1-wildlife-encounters" class="nav-link active" data-scroll-target="#pa1-wildlife-encounters">PA1: Wildlife Encounters</a>
+  <ul class="collapse">
+  <li><a href="#detecting-close-calls-in-wolf-gps-tracking-data" id="toc-detecting-close-calls-in-wolf-gps-tracking-data" class="nav-link" data-scroll-target="#detecting-close-calls-in-wolf-gps-tracking-data">Detecting Close Calls in Wolf GPS Tracking Data</a>
+  <ul class="collapse">
+  <li><a href="#the-story" id="toc-the-story" class="nav-link" data-scroll-target="#the-story">The Story</a></li>
+  <li><a href="#the-data" id="toc-the-data" class="nav-link" data-scroll-target="#the-data">The Data</a></li>
+  <li><a href="#part-1-distance-calculations-10-points" id="toc-part-1-distance-calculations-10-points" class="nav-link" data-scroll-target="#part-1-distance-calculations-10-points">Part 1: Distance Calculations (10 points)</a></li>
+  <li><a href="#part-2-brute-force-closest-pair-15-points" id="toc-part-2-brute-force-closest-pair-15-points" class="nav-link" data-scroll-target="#part-2-brute-force-closest-pair-15-points">Part 2: Brute Force Closest Pair (15 points)</a></li>
+  <li><a href="#part-3-the-divide-and-conquer-algorithm-30-points" id="toc-part-3-the-divide-and-conquer-algorithm-30-points" class="nav-link" data-scroll-target="#part-3-the-divide-and-conquer-algorithm-30-points">Part 3: The Divide-and-Conquer Algorithm (30 points)</a></li>
+  <li><a href="#part-4-finding-wolf-encounters-20-points" id="toc-part-4-finding-wolf-encounters-20-points" class="nav-link" data-scroll-target="#part-4-finding-wolf-encounters-20-points">Part 4: Finding Wolf Encounters (20 points)</a></li>
+  <li><a href="#part-5-performance-analysis-15-points" id="toc-part-5-performance-analysis-15-points" class="nav-link" data-scroll-target="#part-5-performance-analysis-15-points">Part 5: Performance Analysis (15 points)</a></li>
+  <li><a href="#part-6-visualization-10-points" id="toc-part-6-visualization-10-points" class="nav-link" data-scroll-target="#part-6-visualization-10-points">Part 6: Visualization (10 points)</a></li>
+  <li><a href="#why-this-matters" id="toc-why-this-matters" class="nav-link" data-scroll-target="#why-this-matters">Why This Matters</a></li>
+  <li><a href="#grading-rubric" id="toc-grading-rubric" class="nav-link" data-scroll-target="#grading-rubric">Grading Rubric</a></li>
+  <li><a href="#data-source-note" id="toc-data-source-note" class="nav-link" data-scroll-target="#data-source-note">Data Source Note</a></li>
+  <li><a href="#starter-code-location" id="toc-starter-code-location" class="nav-link" data-scroll-target="#starter-code-location">Starter Code Location</a></li>
+  </ul></li>
+  </ul></li>
   </ul>
-<div class="toc-actions"><ul><li><a href="https://github.com/UBC-CS/dsci221/blob/main/memorymar18.md" class="toc-action"><i class="bi bi-github"></i>View source</a></li><li><a href="https://github.com/UBC-CS/dsci221/edit/main/memorymar18.md" class="toc-action"><i class="bi empty"></i>Edit this page</a></li><li><a href="https://github.com/UBC-CS/dsci221/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
+<div class="toc-actions"><ul><li><a href="https://github.com/UBC-CS/dsci221/blob/main/data/pa1_wildlife/PA1_CONCEPT.md" class="toc-action"><i class="bi bi-github"></i>View source</a></li><li><a href="https://github.com/UBC-CS/dsci221/edit/main/data/pa1_wildlife/PA1_CONCEPT.md" class="toc-action"><i class="bi empty"></i>Edit this page</a></li><li><a href="https://github.com/UBC-CS/dsci221/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
@@ -396,58 +446,188 @@ ul.task-list li input[type="checkbox"] {
 
 
 
-<p>we were working on Kali, and had arrived at a list of symmetries that made sense in the context of the problem. There are working implementations, but many of them are broken. I wonder if our whole recent context is lost. It’s going to be difficult to reconstruct the next steps that you suggested. Let me check the memory files and the current working directories for context on the Kali project.</p>
-<p>Globpattern: “**/*” Found 2 files Bash List contents of talks repo and KJ server directories IN ls /Users/cheeren/Repos/talks/ 2&gt;/dev/null &amp;&amp; ls /tmp/KJ/server/ 2&gt;/dev/null &amp;&amp; ls /private/tmp/KJ/server/ 2&gt;/dev/null</p>
-<p>OUT KJ kali references spiro spirograph wccce2026 wids2026 gizmoapp_server gizmoapp_server Bash List kali directory contents IN ls /Users/cheeren/Repos/talks/kali/ &amp;&amp; echo “—” &amp;&amp; ls /tmp/KJ/server/ 2&gt;/dev/null</p>
-<p>OUT images index.html sketch_kali.js slides.qmd theme.scss wildflowers.jpg — gizmoapp_server Read sketch_kali.js Good - I can see the full current state of the code. Let me also check the slides for context on what was being discussed.</p>
-<p>Read slides.qmd Read index.html there are no slides for this project. The previous conversation context is indeed gone. But I’ve read the current sketch_kali.js in full, so let me reconstruct an honest assessment of where things stand.</p>
-<p>Current state of the 6 groups:</p>
-<p>Group n reflect slices Likely status p6m 6 true 12 (×30°) Probably working (the original) p6 6 false 6 (×60°) Probably working (same hex geometry) p4m 4 true 8 (×45°) Probably working (sq lattice, full coverage) p4 4 false 4 (×90°) Probably working (sq lattice, full coverage) p3m1 3 true 6 (×60°) Suspect — hex lattice spacing may be wrong for 3-fold period p3 3 false 3 (×120°) Suspect — same hex grid spacing issue The two specific things I’d flag without seeing it run:</p>
-<p>Lattice period for p3/p3m1: the translation lattice for a 3-fold group is larger than for 6-fold. The hex grid uses the same dx = 1.5 * triSize for all hex groups — this is correct for p6/p6m but may produce visible gaps or wrong-scale tiling for p3/p3m1.</p>
-<p>UV flip logic for p3m1: the mirror = g.reflect &amp;&amp; (k % 2 === 1) alternation may not produce the correct reflection symmetry for p3m1 (as opposed to p31m, which has reflections in different positions).</p>
-<p>Can you tell me:</p>
-<p>Which specific groups look broken when you open it in a browser? What the visual artifact is (gaps? wrong pattern? seams)? That will let me quickly reconstruct the plan rather than guess at it. Alternatively, if you remember any of the groups we were adding (beyond the current 6), that would help too.</p>
-<p>Got it — the slides.qmd is just a placeholder. This is a standalone interactive demo, not a talk. Let me save that to memory.</p>
-<p>Write kali.md 15 lines Edit MEMORY.md Edit failed Read MEMORY.md Edit MEMORY.md Added 7 lines Noted and saved. So — back to the question: do you want to open it in the browser and describe what looks wrong, or should I work through the code to identify the likely bugs in the broken groups?</p>
-<p>sketch_kali.js i think i can almost recreate the list of tilings i’d like you to recreate: 1) 60-60-60: p3, p31m, p3m1 2) 30-60-90: p6, p6m 3) 45-45-90: p4? p4m? idk 4) 120 - 30-30: center to 2 vertices of an equilateral triangle 5) kite: center to 2-medians and a vertex of an equilateral triangle.</p>
-<p>red triangle on the base image determines the colors of the tilings. This is a good foundation to reconstruct from. Let me map it out clearly:</p>
-<p>What you’re describing is 5 source triangle shapes, each producing different symmetry groups.</p>
-<section id="shape-angles-groups-notes" class="level1">
-<h1>Shape Angles Groups Notes</h1>
-<p>1 Equilateral 60-60-60 p3, p31m, p3m1 Current code has p3m1 but not p31m 2 Right 30-60-90 p6, p6m In code but wrong source triangle shape (currently 30-75-75 isoceles) 3 Right isoceles 45-45-90 p4, p4m Same issue — isoceles not right-angle 4 Obtuse isoceles 120-30-30 ??? Current p3 uses this fan angle — but which group did we assign? 5 Kite quadrilateral ??? Not in current code Two things I can confirm from the code:</p>
-<p>p31m is missing — the GROUPS object has p3m1 but not p31m (they differ in which 3-fold centers lie on mirror lines) Source triangles are all isoceles — the code always uses texRadius for both P1 and P2, so the red triangle is always isoceles. For 30-60-90 and 45-45-90 you need P1 and P2 at different distances from texCenter The murkier ones are items 4 and 5. For item 4, did we decide that was p3 (pure 3-fold rotation, no mirrors, obtuse pie-slice source)? And for item 5 (the kite) — do you remember which wallpaper group or what the symmetry operation was? That one seems to require a fundamentally different tile-drawing approach.</p>
-<p>for p3, why were we using the obtuse triangles at all? We weren’t — it’s an artifact of the fan implementation.</p>
-<p>The fan approach always produces an isoceles source triangle with the apex at the tile center and apex angle = 360°/n.&nbsp;For p3, n=3, so 360°/3 = 120°. The code just mechanically does that, producing the obtuse 120-30-30 triangle.</p>
-<p>But p3’s actual fundamental domain is equilateral (60-60-60). The obtuse version was never a deliberate choice — it fell out of reusing the same drawing code for all groups.</p>
-<p>So the right fix for p3 (and p31m, p3m1) is to use a 60-60-60 equilateral source triangle, which means the tile center is not a vertex of the source triangle — it’s outside it. That breaks the current assumption where texCenter is always the apex of the fan. For those groups, the source triangle parameterization needs to change entirely.</p>
-<p>the algorithm should always be to tile space using the chosen shape and symmetry, and then texture the shapes based on what’s in the red triangle. Yes — that’s the right way to think about it. It makes the algorithm clean and consistent:</p>
-<p>Tile space with the chosen shape (equilateral, 30-60-90, etc.) using the symmetry group’s lattice and operations Texture each tile by mapping its vertices to the corresponding points of the red triangle in the source image The consequence: the red triangle’s shape should always match the tile shape. For p3/p31m/p3m1, the red triangle is equilateral. For p6/p6m it’s a 30-60-90 right triangle. For p4/p4m it’s a 45-45-90 right triangle.</p>
-<p>The current code breaks this principle. It uses texCenter as a fan apex and texRadius for both P1 and P2 — so the red triangle is always isoceles regardless of group. That’s the root bug.</p>
-<p>The fix is to reparameterize the source triangle as three independent control points (not apex + two equidistant radial points), where the shape of those three points matches the tile shape for the active group. Then UV mapping is just barycentric: canonical tile vertices → red triangle vertices.</p>
-<p>This also resolves the grid spacing issue naturally — once you know the tile shape and size, the lattice vectors follow from geometry, not from the current one-size-fits-all triSize.</p>
-<p>Shall I start with this rearchitecting? The most logical order would be:</p>
-<p>Reparameterize the source triangle per group Fix drawTile() to use correct vertex UVs per group Fix grid spacing per group Add the missing p31m just an addendum: the 30/30/120 triangle and kite are also just tilings inside the equilateral grid. I don’t think we have too much freedom w symmetry there – they are all sort of like p3, right? Right — because the 120-30-30 and kite are both subdivisions of the equilateral triangle:</p>
-<p>1 equilateral = 3 × (120-30-30) — connect centroid to each vertex 1 equilateral = 6 × kites — connect centroid to each vertex AND each edge midpoint So they live on the same hexagonal lattice. The 120-30-30 tiles with 3-fold rotation (essentially p3 — the geometry doesn’t allow anything richer without mirrors). The kite has one axis of bilateral symmetry baked in, so it behaves like p3 with a single reflection — but the reflection is determined by the kite’s geometry, not a free choice.</p>
-<p>So the full taxonomy collapses to something like:</p>
-<p>Lattice Tile shape Modes Hex 60-60-60 equilateral p3, p31m, p3m1 Hex 120-30-30 (⅓ equilateral) p3 only Hex kite (⅙ equilateral) p3 + forced reflection Hex 30-60-90 p6, p6m Square 45-45-90 p4, p4m Items 4 and 5 don’t need separate group names — they’re just different source triangle shapes that happen to live on the hex grid with constrained symmetry.</p>
-<p>Does that match your intuition? If so, the implementation plan is clear: 5 tile shapes, 9 modes total.</p>
-<p>yes, except i was imagining that the kite was a quadrilateral (which is what’s interesting) – center to median to vertex to median to center. Got it — the kite is:</p>
-<p>O → M₁ → V → M₂ → O Where O is the equilateral centroid, V is a vertex, M₁ and M₂ are the midpoints of the two sides meeting at V.</p>
-<p>That’s what makes it interesting — it’s the only non-triangular tile in your set. Six kites fill the equilateral, and the kite has a built-in mirror axis (the O→V diagonal), so the two triangular halves of the kite are reflections of each other.</p>
-<p>For implementation this means:</p>
-<p>The red shape on the source image is a quadrilateral, not a triangle Drawing it requires splitting into 2 triangles (O, M₁, V) and (O, V, M₂) — but the UV mapping ties them together across the shared O→V edge so the reflection is seamless The tiling is still the same hex lattice, just with 6 kites per equilateral instead of 1 equilateral or 3 obtuse triangles So the updated taxonomy:</p>
-<p>Tile shape Type Modes 60-60-60 equilateral triangle p3, p31m, p3m1 120-30-30 (⅓ equilateral) triangle p3-only kite (⅙ equilateral) quadrilateral p3 + forced mirror 30-60-90 triangle p6, p6m 45-45-90 triangle p4, p4m Ready to start implementing when you are.</p>
-<p>3 kites fill the equilateral You’re right, sorry. The equilateral has 3 vertices, each gives one kite (O, M₁, V, M₂), so 3 kites = 1 equilateral. Same area as the 120-30-30 triangle — just a different shape for the same ⅓ subdivision.</p>
-<p>Updated:</p>
-<p>Tile shape Fraction of equilateral Modes 60-60-60 equilateral 1 p3, p31m, p3m1 120-30-30 (centroid + 2 vertices) ⅓ p3-only kite (centroid + vertex + 2 edge midpoints) ⅓ p3 + forced mirror 30-60-90 — (different lattice scale) p6, p6m 45-45-90 — p4, p4m The 120-30-30 and kite are the same ⅓ subdivision of the equilateral, just cut differently — one along vertex-to-vertex lines, the other along vertex-to-midpoint lines.</p>
-<p>idk what you mean by “forced mirror” for the kite – the red shape will be a kite whose coloring is asymmetric Right — the kite is just the tile shape, not a constraint on the symmetry. The coloring is whatever the source image has in that kite region, no reflection applied. So it’s the same as the 120-30-30 case: pure 3-fold rotation, p3-only.</p>
-<p>Simplified:</p>
-<p>Tile shape Symmetry Modes 60-60-60 equilateral hex p3, p31m, p3m1 120-30-30 triangle hex p3 kite hex p3 30-60-90 triangle hex p6, p6m 45-45-90 triangle square p4, p4m The only distinction between 120-30-30 and kite is the tile shape — both are p3, both are ⅓ of the equilateral. The kite is interesting purely because the quadrilateral source region samples the image differently.</p>
-<p>ok, now i think i understand – for the kite and obtuse, we COULD use any of the p3 symmetries because they’re really just different ways of creating the original 60/60/60. SO, i’d like for the kite to be p3m1 and the obtuse to be p3. That makes sense — since all three (equilateral, kite, obtuse) reconstruct the same equilateral grid, you can freely assign which p3-family symmetry each uses. The final list:</p>
-<p>Tile shape Symmetry 60-60-60 equilateral p3, p31m, p3m1 120-30-30 obtuse p3 kite p3m1 30-60-90 right p6, p6m 45-45-90 right isoceles p4, p4m 9 modes total across 5 tile shapes. Ready to start rewriting sketch_kali.js?</p>
-<p>YES! do we need to do that a little at a time so you don’t go over on tokens? yes please implement API Error: Claude’s response exceeded the 32000 output token maximum. To configure this behavior, set the CLAUDE_CODE_MAX_OUTPUT_TOKENS environment variable.</p>
+<section id="pa1-wildlife-encounters" class="level1">
+<h1>PA1: Wildlife Encounters</h1>
+<section id="detecting-close-calls-in-wolf-gps-tracking-data" class="level2">
+<h2 class="anchored" data-anchor-id="detecting-close-calls-in-wolf-gps-tracking-data">Detecting Close Calls in Wolf GPS Tracking Data</h2>
+<section id="the-story" class="level3">
+<h3 class="anchored" data-anchor-id="the-story">The Story</h3>
+<p>You’re a wildlife biologist studying wolf pack territories in the Alberta-BC border region. Wolf packs are highly territorial - when wolves from different packs encounter each other, conflicts can be deadly.</p>
+<p>Using GPS collar data from 19 wolves across 5 packs, your job is to detect <strong>potential encounter events</strong> - moments when wolves from different packs came dangerously close to each other.</p>
+<p>With 3,420 GPS readings, checking all pairs naively would require <strong>5.8 million distance calculations</strong>. Your algorithm needs to be smarter.</p>
+<hr>
+</section>
+<section id="the-data" class="level3">
+<h3 class="anchored" data-anchor-id="the-data">The Data</h3>
+<p><strong>wolf_tracking.csv</strong> - 30 days of GPS data (June 2024) - 19 wolves across 5 packs (Yellowhead, Smoky, Jasper, Willmore, Kakwa) - ~180 GPS pings per wolf (every 4 hours) - Columns: <code>wolf_id</code>, <code>pack_id</code>, <code>timestamp</code>, <code>latitude</code>, <code>longitude</code></p>
+<p><strong>wolf_tracking_small.csv</strong> - 4 wolves for testing (720 records)</p>
+<hr>
+</section>
+<section id="part-1-distance-calculations-10-points" class="level3">
+<h3 class="anchored" data-anchor-id="part-1-distance-calculations-10-points">Part 1: Distance Calculations (10 points)</h3>
+<p>Implement <code>haversine_distance(lat1, lon1, lat2, lon2)</code> to calculate the distance in kilometers between two GPS coordinates.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> haversine_distance(lat1, lon1, lat2, lon2):</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="co">    Calculate the great-circle distance between two points on Earth.</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="co">    Args:</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="co">        lat1, lon1: Coordinates of first point (degrees)</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="co">        lat2, lon2: Coordinates of second point (degrees)</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="co">    Returns:</span></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="co">        Distance in kilometers</span></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>This is the foundation - you’ll use this in every subsequent part.</p>
+<hr>
+</section>
+<section id="part-2-brute-force-closest-pair-15-points" class="level3">
+<h3 class="anchored" data-anchor-id="part-2-brute-force-closest-pair-15-points">Part 2: Brute Force Closest Pair (15 points)</h3>
+<p>Implement <code>closest_pair_brute(points)</code> that finds the two closest points using the naive O(n²) approach.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> closest_pair_brute(points):</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="co">    Find the closest pair of points using brute force.</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="co">    Args:</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="co">        points: List of (x, y) tuples</span></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a><span class="co">    Returns:</span></span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a><span class="co">        ((x1, y1), (x2, y2), distance) - the two closest points and their distance</span></span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Test it on the small dataset. Time it. Feel the pain.</p>
+<hr>
+</section>
+<section id="part-3-the-divide-and-conquer-algorithm-30-points" class="level3">
+<h3 class="anchored" data-anchor-id="part-3-the-divide-and-conquer-algorithm-30-points">Part 3: The Divide-and-Conquer Algorithm (30 points)</h3>
+<p>Now implement the O(n log n) recursive algorithm:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> closest_pair_recursive(points):</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="co">    Find the closest pair of points using divide-and-conquer.</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a><span class="co">    The algorithm:</span></span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a><span class="co">    1. Base case: if n &lt;= 3, use brute force</span></span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a><span class="co">    2. Sort points by x-coordinate</span></span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a><span class="co">    3. Divide into left and right halves</span></span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a><span class="co">    4. Recursively find closest pair in each half</span></span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a><span class="co">    5. The tricky part: check the "strip" near the dividing line</span></span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a><span class="co">    Returns:</span></span>
+<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a><span class="co">        ((x1, y1), (x2, y2), distance)</span></span>
+<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>The key insight: after finding the minimum distance <code>d</code> in both halves, you only need to check points within distance <code>d</code> of the dividing line. And for each point in this strip, you only need to check at most 7 other points (sorted by y-coordinate).</p>
+<hr>
+</section>
+<section id="part-4-finding-wolf-encounters-20-points" class="level3">
+<h3 class="anchored" data-anchor-id="part-4-finding-wolf-encounters-20-points">Part 4: Finding Wolf Encounters (20 points)</h3>
+<p>Now apply your algorithm to the real problem:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> find_inter_pack_encounters(df, distance_threshold_km<span class="op">=</span><span class="fl">2.0</span>):</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="co">    Find all instances where wolves from DIFFERENT packs came within</span></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="co">    the threshold distance of each other.</span></span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a><span class="co">    Args:</span></span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a><span class="co">        df: DataFrame with wolf tracking data</span></span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a><span class="co">        distance_threshold_km: Distance that counts as an "encounter"</span></span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a><span class="co">    Returns:</span></span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a><span class="co">        List of encounter events: [</span></span>
+<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a><span class="co">            {</span></span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a><span class="co">                'wolf1': 'W001', 'pack1': 'Yellowhead',</span></span>
+<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a><span class="co">                'wolf2': 'W013', 'pack2': 'Willmore',</span></span>
+<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a><span class="co">                'timestamp1': '2024-06-15T08:00:00',</span></span>
+<span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a><span class="co">                'timestamp2': '2024-06-15T12:00:00',</span></span>
+<span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a><span class="co">                'distance_km': 1.3,</span></span>
+<span id="cb4-18"><a href="#cb4-18" aria-hidden="true" tabindex="-1"></a><span class="co">                'location': (54.12, -119.87)</span></span>
+<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a><span class="co">            },</span></span>
+<span id="cb4-20"><a href="#cb4-20" aria-hidden="true" tabindex="-1"></a><span class="co">            ...</span></span>
+<span id="cb4-21"><a href="#cb4-21" aria-hidden="true" tabindex="-1"></a><span class="co">        ]</span></span>
+<span id="cb4-22"><a href="#cb4-22" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>The challenge: you need to consider both space AND time. A “close call” means wolves were close in space at approximately the same time.</p>
+<hr>
+</section>
+<section id="part-5-performance-analysis-15-points" class="level3">
+<h3 class="anchored" data-anchor-id="part-5-performance-analysis-15-points">Part 5: Performance Analysis (15 points)</h3>
+<ol type="1">
+<li>Time your brute-force algorithm on datasets of size 100, 500, 1000, 2000, 3420</li>
+<li>Time your divide-and-conquer algorithm on the same datasets</li>
+<li>Plot both on the same graph</li>
+<li>Fit the theoretical curves O(n²) and O(n log n) to your data</li>
+<li>Answer: At what size n does divide-and-conquer become 10x faster?</li>
+</ol>
+<hr>
+</section>
+<section id="part-6-visualization-10-points" class="level3">
+<h3 class="anchored" data-anchor-id="part-6-visualization-10-points">Part 6: Visualization (10 points)</h3>
+<p>Create a visualization showing: - Wolf territories (as convex hulls or heat maps) - Movement paths colored by pack - Detected encounters highlighted with markers - A timeline showing when encounters occurred</p>
+<hr>
+</section>
+<section id="why-this-matters" class="level3">
+<h3 class="anchored" data-anchor-id="why-this-matters">Why This Matters</h3>
+<p>This isn’t just an academic exercise. Real wildlife biologists use exactly these techniques to: - Study territorial dynamics - Predict conflict zones for conservation - Plan wildlife corridors - Understand disease transmission between populations</p>
+<p>The closest-pair algorithm is also used in: - Collision detection in physics simulations - Finding duplicate records in databases - Cluster analysis in machine learning - Computer graphics and computational geometry</p>
+<hr>
+</section>
+<section id="grading-rubric" class="level3">
+<h3 class="anchored" data-anchor-id="grading-rubric">Grading Rubric</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Part</th>
+<th>Points</th>
+<th>Focus</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. Haversine distance</td>
+<td>10</td>
+<td>Correctness</td>
+</tr>
+<tr class="even">
+<td>2. Brute force</td>
+<td>15</td>
+<td>Correctness</td>
+</tr>
+<tr class="odd">
+<td>3. Divide-and-conquer</td>
+<td>30</td>
+<td>Correctness + Recursion</td>
+</tr>
+<tr class="even">
+<td>4. Wolf encounters</td>
+<td>20</td>
+<td>Application + Edge cases</td>
+</tr>
+<tr class="odd">
+<td>5. Performance analysis</td>
+<td>15</td>
+<td>Analysis + Plotting</td>
+</tr>
+<tr class="even">
+<td>6. Visualization</td>
+<td>10</td>
+<td>Creativity + Clarity</td>
+</tr>
+<tr class="odd">
+<td><strong>Total</strong></td>
+<td><strong>100</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<hr>
+</section>
+<section id="data-source-note" class="level3">
+<h3 class="anchored" data-anchor-id="data-source-note">Data Source Note</h3>
+<p>The wolf tracking data is synthetically generated based on realistic movement patterns from published studies of wolf packs in Alberta and British Columbia. Real wolf tracking data is available from <a href="https://www.movebank.org">Movebank</a>, a free database hosted by the Max Planck Institute of Animal Behavior.</p>
+<hr>
+</section>
+<section id="starter-code-location" class="level3">
+<h3 class="anchored" data-anchor-id="starter-code-location">Starter Code Location</h3>
+<p>See <code>pa1_starter.py</code> for function signatures and test cases.</p>
 
 
+</section>
+</section>
 </section>
 
 </main> <!-- /main -->
@@ -872,7 +1052,7 @@ ul.task-list li input[type="checkbox"] {
 </div>   
     <div class="nav-footer-center">
       &nbsp;
-    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/UBC-CS/dsci221/blob/main/memorymar18.md" class="toc-action"><i class="bi bi-github"></i>View source</a></li><li><a href="https://github.com/UBC-CS/dsci221/edit/main/memorymar18.md" class="toc-action"><i class="bi empty"></i>Edit this page</a></li><li><a href="https://github.com/UBC-CS/dsci221/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/UBC-CS/dsci221/blob/main/data/pa1_wildlife/PA1_CONCEPT.md" class="toc-action"><i class="bi bi-github"></i>View source</a></li><li><a href="https://github.com/UBC-CS/dsci221/edit/main/data/pa1_wildlife/PA1_CONCEPT.md" class="toc-action"><i class="bi empty"></i>Edit this page</a></li><li><a href="https://github.com/UBC-CS/dsci221/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
     <div class="nav-footer-right">
 <p>UBC’s Point Grey Campus is located on the traditional, ancestral, and unceded territory of the <a href="https://www.musqueam.bc.ca/">xʷməθkʷəy̓ə (Musqueam)</a> people.</p>
 </div>
