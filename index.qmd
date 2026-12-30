@@ -1,12 +1,5 @@
 ---
 title: ""
-listing:
-  id: most-recent-announcement
-  contents: posts
-  sort: "date desc"
-  type: default
-  max-items: 1
-  fields: [title, subtitle, description, date, image, reading-time]
 execute:
   freeze: false
 ---
@@ -28,11 +21,6 @@ execute:
 Livestream <a href="https://canvas.ubc.ca/courses/197100/external_tools/61556"><img src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Zoom_Communications_Logo.svg" alt="Zoom" style="height:12px; vertical-align:middle;"></a>
 :::
 :::::
-
-## Weekly announcement
-
-::: {#most-recent-announcement}
-:::
 
 ```{r}
 #| label: setup
