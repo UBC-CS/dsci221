@@ -36,8 +36,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<script src="site_libs/quarto-listing/list.min.js"></script>
-<script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -80,59 +78,7 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-<script>
 
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-most-recent-announcement .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-title','listing-subtitle','listing-description','listing-date','listing-image','listing-reading-time',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
-      
-      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-most-recent-announcement'] = new List('listing-most-recent-announcement', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-  </script>
-
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 <link rel="stylesheet" href="styles/styles.css">
 <meta property="og:title" content="– DSCI 221: Data Structures and Algorithms for Data Science">
@@ -368,12 +314,6 @@ window.Quarto = {
       <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./announcements.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Announcements</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
   <a href="./syllabus.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Syllabus</span></a>
   </div>
@@ -441,14 +381,8 @@ window.Quarto = {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#weekly-announcement" id="toc-weekly-announcement" class="nav-link active" data-scroll-target="#weekly-announcement">Weekly announcement</a></li>
-  </ul>
-<div class="toc-actions"><ul><li><a href="https://github.com/UBC-CS/dsci221/blob/main/index.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li><li><a href="https://github.com/UBC-CS/dsci221/edit/main/index.qmd" class="toc-action"><i class="bi empty"></i>Edit this page</a></li><li><a href="https://github.com/UBC-CS/dsci221/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
@@ -468,61 +402,29 @@ window.Quarto = {
 </div><div class="column" style="width:50%;">
 <p><strong>Class</strong><br>
 Mon/Wed 11am (in-person), Tue (video)<br>
-<a href="https://maps.ubc.ca/?code=MCML">158 HR MacMillan Building</a><br>
+<a href="https://maps.ubc.ca/?code=MCML">166 HR MacMillan Building</a><br>
 Livestream <a href="https://canvas.ubc.ca/courses/197100/external_tools/61556"><img src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Zoom_Communications_Logo.svg" alt="Zoom" style="height:12px; vertical-align:middle;"></a></p>
 </div>
 </div>
-<section id="weekly-announcement" class="level2">
-<h2 class="anchored" data-anchor-id="weekly-announcement">Weekly announcement</h2>
-<div id="listing-most-recent-announcement" class="quarto-listing quarto-listing-container-default">
-<div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="b3JpZW50YXRpb24=" data-listing-date-sort="1767571200000" data-listing-file-modified-sort="1798586695119" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="98">
-<div class="thumbnail"><a href="./posts/00_welcome/index.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/00_welcome/index.html" class="no-external-icon">Welcome to DSCI 221!</a>
-</h3>
-<div class="listing-description">
-<a href="./posts/00_welcome/index.html" class="no-external-icon">
-<p>Data Structures for Data Science</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/00_welcome/index.html" class="no-external-icon">
-<div class="listing-date">
-Jan 5, 2026
-</div>
-<div class="listing-reading-time">1 min</div>
-</a>
-</div>
-</div>
-</div>
-<div class="listing-no-matching d-none">No matching items</div>
-</div>
 <div class="cell">
 <div class="cell-output-display">
-<div id="kluwtlvyfo" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#kluwtlvyfo table {
+<div id="ecaqsgogwk" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#ecaqsgogwk table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#kluwtlvyfo thead, #kluwtlvyfo tbody, #kluwtlvyfo tfoot, #kluwtlvyfo tr, #kluwtlvyfo td, #kluwtlvyfo th {
+#ecaqsgogwk thead, #ecaqsgogwk tbody, #ecaqsgogwk tfoot, #ecaqsgogwk tr, #ecaqsgogwk td, #ecaqsgogwk th {
   border-style: none;
 }
 
-#kluwtlvyfo p {
+#ecaqsgogwk p {
   margin: 0;
   padding: 0;
 }
 
-#kluwtlvyfo .gt_table {
+#ecaqsgogwk .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -548,12 +450,12 @@ Jan 5, 2026
   border-left-color: #D3D3D3;
 }
 
-#kluwtlvyfo .gt_caption {
+#ecaqsgogwk .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#kluwtlvyfo .gt_title {
+#ecaqsgogwk .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -565,7 +467,7 @@ Jan 5, 2026
   border-bottom-width: 0;
 }
 
-#kluwtlvyfo .gt_subtitle {
+#ecaqsgogwk .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -577,7 +479,7 @@ Jan 5, 2026
   border-top-width: 0;
 }
 
-#kluwtlvyfo .gt_heading {
+#ecaqsgogwk .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -589,13 +491,13 @@ Jan 5, 2026
   border-right-color: #D3D3D3;
 }
 
-#kluwtlvyfo .gt_bottom_border {
+#ecaqsgogwk .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#kluwtlvyfo .gt_col_headings {
+#ecaqsgogwk .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -610,7 +512,7 @@ Jan 5, 2026
   border-right-color: #D3D3D3;
 }
 
-#kluwtlvyfo .gt_col_heading {
+#ecaqsgogwk .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -630,7 +532,7 @@ Jan 5, 2026
   overflow-x: hidden;
 }
 
-#kluwtlvyfo .gt_column_spanner_outer {
+#ecaqsgogwk .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -642,15 +544,15 @@ Jan 5, 2026
   padding-right: 4px;
 }
 
-#kluwtlvyfo .gt_column_spanner_outer:first-child {
+#ecaqsgogwk .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#kluwtlvyfo .gt_column_spanner_outer:last-child {
+#ecaqsgogwk .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#kluwtlvyfo .gt_column_spanner {
+#ecaqsgogwk .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -662,11 +564,11 @@ Jan 5, 2026
   width: 100%;
 }
 
-#kluwtlvyfo .gt_spanner_row {
+#ecaqsgogwk .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#kluwtlvyfo .gt_group_heading {
+#ecaqsgogwk .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -692,7 +594,7 @@ Jan 5, 2026
   text-align: left;
 }
 
-#kluwtlvyfo .gt_empty_group_heading {
+#ecaqsgogwk .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -707,15 +609,15 @@ Jan 5, 2026
   vertical-align: middle;
 }
 
-#kluwtlvyfo .gt_from_md > :first-child {
+#ecaqsgogwk .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#kluwtlvyfo .gt_from_md > :last-child {
+#ecaqsgogwk .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#kluwtlvyfo .gt_row {
+#ecaqsgogwk .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -734,7 +636,7 @@ Jan 5, 2026
   overflow-x: hidden;
 }
 
-#kluwtlvyfo .gt_stub {
+#ecaqsgogwk .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -747,7 +649,7 @@ Jan 5, 2026
   padding-right: 5px;
 }
 
-#kluwtlvyfo .gt_stub_row_group {
+#ecaqsgogwk .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -761,15 +663,15 @@ Jan 5, 2026
   vertical-align: top;
 }
 
-#kluwtlvyfo .gt_row_group_first td {
+#ecaqsgogwk .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#kluwtlvyfo .gt_row_group_first th {
+#ecaqsgogwk .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#kluwtlvyfo .gt_summary_row {
+#ecaqsgogwk .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -779,16 +681,16 @@ Jan 5, 2026
   padding-right: 5px;
 }
 
-#kluwtlvyfo .gt_first_summary_row {
+#ecaqsgogwk .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#kluwtlvyfo .gt_first_summary_row.thick {
+#ecaqsgogwk .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#kluwtlvyfo .gt_last_summary_row {
+#ecaqsgogwk .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -798,7 +700,7 @@ Jan 5, 2026
   border-bottom-color: #D3D3D3;
 }
 
-#kluwtlvyfo .gt_grand_summary_row {
+#ecaqsgogwk .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -808,7 +710,7 @@ Jan 5, 2026
   padding-right: 5px;
 }
 
-#kluwtlvyfo .gt_first_grand_summary_row {
+#ecaqsgogwk .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -818,7 +720,7 @@ Jan 5, 2026
   border-top-color: #D3D3D3;
 }
 
-#kluwtlvyfo .gt_last_grand_summary_row_top {
+#ecaqsgogwk .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -828,11 +730,11 @@ Jan 5, 2026
   border-bottom-color: #D3D3D3;
 }
 
-#kluwtlvyfo .gt_striped {
+#ecaqsgogwk .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#kluwtlvyfo .gt_table_body {
+#ecaqsgogwk .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -841,7 +743,7 @@ Jan 5, 2026
   border-bottom-color: #D3D3D3;
 }
 
-#kluwtlvyfo .gt_footnotes {
+#ecaqsgogwk .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -855,7 +757,7 @@ Jan 5, 2026
   border-right-color: #D3D3D3;
 }
 
-#kluwtlvyfo .gt_footnote {
+#ecaqsgogwk .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -864,7 +766,7 @@ Jan 5, 2026
   padding-right: 5px;
 }
 
-#kluwtlvyfo .gt_sourcenotes {
+#ecaqsgogwk .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -878,7 +780,7 @@ Jan 5, 2026
   border-right-color: #D3D3D3;
 }
 
-#kluwtlvyfo .gt_sourcenote {
+#ecaqsgogwk .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -886,72 +788,72 @@ Jan 5, 2026
   padding-right: 5px;
 }
 
-#kluwtlvyfo .gt_left {
+#ecaqsgogwk .gt_left {
   text-align: left;
 }
 
-#kluwtlvyfo .gt_center {
+#ecaqsgogwk .gt_center {
   text-align: center;
 }
 
-#kluwtlvyfo .gt_right {
+#ecaqsgogwk .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#kluwtlvyfo .gt_font_normal {
+#ecaqsgogwk .gt_font_normal {
   font-weight: normal;
 }
 
-#kluwtlvyfo .gt_font_bold {
+#ecaqsgogwk .gt_font_bold {
   font-weight: bold;
 }
 
-#kluwtlvyfo .gt_font_italic {
+#ecaqsgogwk .gt_font_italic {
   font-style: italic;
 }
 
-#kluwtlvyfo .gt_super {
+#ecaqsgogwk .gt_super {
   font-size: 65%;
 }
 
-#kluwtlvyfo .gt_footnote_marks {
+#ecaqsgogwk .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#kluwtlvyfo .gt_asterisk {
+#ecaqsgogwk .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#kluwtlvyfo .gt_indent_1 {
+#ecaqsgogwk .gt_indent_1 {
   text-indent: 5px;
 }
 
-#kluwtlvyfo .gt_indent_2 {
+#ecaqsgogwk .gt_indent_2 {
   text-indent: 10px;
 }
 
-#kluwtlvyfo .gt_indent_3 {
+#ecaqsgogwk .gt_indent_3 {
   text-indent: 15px;
 }
 
-#kluwtlvyfo .gt_indent_4 {
+#ecaqsgogwk .gt_indent_4 {
   text-indent: 20px;
 }
 
-#kluwtlvyfo .gt_indent_5 {
+#ecaqsgogwk .gt_indent_5 {
   text-indent: 25px;
 }
 
-#kluwtlvyfo .katex-display {
+#ecaqsgogwk .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#kluwtlvyfo div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#ecaqsgogwk div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -1188,8 +1090,6 @@ Jan 5, 2026
 </div>
 
 
-
-</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -1724,7 +1624,7 @@ Jan 5, 2026
 </div>   
     <div class="nav-footer-center">
       &nbsp;
-    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/UBC-CS/dsci221/blob/main/index.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li><li><a href="https://github.com/UBC-CS/dsci221/edit/main/index.qmd" class="toc-action"><i class="bi empty"></i>Edit this page</a></li><li><a href="https://github.com/UBC-CS/dsci221/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
+    <div class="toc-actions"><ul><li><a href="https://github.com/UBC-CS/dsci221/blob/main/index.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li><li><a href="https://github.com/UBC-CS/dsci221/edit/main/index.qmd" class="toc-action"><i class="bi empty"></i>Edit this page</a></li><li><a href="https://github.com/UBC-CS/dsci221/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
     <div class="nav-footer-right">
 <p>UBC’s Point Grey Campus is located on the traditional, ancestral, and unceded territory of the <a href="https://www.musqueam.bc.ca/">xʷməθkʷəy̓ə (Musqueam)</a> people.</p>
 </div>
