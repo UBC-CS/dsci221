@@ -48,11 +48,11 @@ By the end of this course, students will be able to:
 
 ## Lecture Material and Course Content
 
-DSCI 221 meets officially MWF at 11am in MacMillan 158. After the first week, the schedule shifts:
+DSCI 221 meets officially MWF at 11am in MacMillan 166. After the first week, the schedule shifts:
 
-- **Monday**: In-person lecture (MCML 158)
+- **Monday**: In-person lecture (MCML 166)
 - **Tuesday**: Online video lecture (asynchronous)
-- **Wednesday**: In-person lecture (MCML 158)
+- **Wednesday**: In-person lecture (MCML 166)
 - **Friday**: No class (after week 1)
 
 Class meetings will be a mixture of theoretical narrative, worked examples, and problem-solving exercises. You will learn about algorithmic efficiency, correctness proofs, and the design of data structures—applying these ideas to problems that arise in data science contexts.

@@ -2,12 +2,12 @@ course:
   code: "DSCI 221"
   title: "Data Structures and Algorithms for Data Science"
   full-title: "DSCI 221: Data Structures and Algorithms for Data Science"
-  term: "2025 W2"
-  term-end-date: "2026-04-10"
+  term: "2026 W2"
+  term-end-date: "2027-04-12"
   time: "Mon/Wed 11am (in-person), Tue (video)"
   location: >
     HR MacMillan Building (MCML, [Wayfinding at UBC](https://maps.ubc.ca/?code=MCML),
-    [Google Maps](https://maps.app.goo.gl/ygAdaiBoed4kAvDq7)), Rm 158
+    [Google Maps](https://maps.app.goo.gl/ygAdaiBoed4kAvDq7)), Rm 166
   website: "https://ubc-cs.github.io/dsci221"
   repo: "https://github.com/UBC-CS/dsci221"
   lms: "https://canvas.ubc.ca/courses/197100"
